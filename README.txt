@@ -9,7 +9,7 @@ Project IT/
 │── Songs/              # Thư mục chứa các tệp âm thanh  
 │── Video/              # Thư mục chứa các tệp video  
 │── Videos of octopus/  # Thư mục chứa các video về bạch tuộc tạo bằng Blender 
-│── homepage.html       # Trang chính của website  
+│── index.html       # Trang chính của website  
 │── trangphu1.html      # Trang phụ 1  
 │── trangphu2.html      # Trang phụ 2  
 │── trangphu3.html      # Trang phụ 3  
@@ -25,7 +25,7 @@ Lưu ý: Để website hiển thị đúng nội dung, người dùng cần tả
 Visual Studio Code (VS Code) hoặc một trình soạn thảo mã nguồn tương tự.
 3. Cách chạy website
 Tải các file, folder chứa ảnh, video trong Folder Project IT về máy.
-Mở Library và ấn chọn File tên Homepage.html và chọn open bằng trình duyệt bất kì
+Mở Library và ấn chọn File tên index.html và chọn open bằng trình duyệt bất kì
 Trình duyệt web sẽ tự động mở và hiển thị trang chủ của website.
 Nếu gặp vấn đề trong quá trình chạy, vui lòng kiểm tra lại cấu trúc thư mục và đảm bảo tất cả tệp cần thiết đã được đặt đúng vị trí.
 
