@@ -1,0 +1,77 @@
+/* Thiết lập cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #a08add, #f0c7f3);
+    color: #333;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  /* Card chính */
+  .card-item {
+    max-width: 1000px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+  }
+  
+  /* Hình ảnh */
+  .user-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+  
+  /* Tiêu đề */
+  h2 {
+    margin: -50px 0 20px 20px;
+    color: white;
+    font-size: 1.8rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* Nội dung */
+  p {
+    padding: 0 20px 15px;
+    line-height: 1.5;
+  }
+  
+  /* Chữ cái đầu tiên */
+  p:first-of-type::first-letter {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #0066cc;
+    float: left;
+    margin-right: 8px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    .user-image {
+      height: 180px;
+    }
+    
+    h2 {
+      font-size: 1.5rem;
+      margin-left: 15px;
+    }
+    
+    p {
+      padding: 0 15px 10px;
+      font-size: 0.95rem;
+    }
+    
+    p:first-of-type::first-letter {
+      font-size: 2.5rem;
+    }
+  }
